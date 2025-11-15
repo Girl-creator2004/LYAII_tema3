@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="513.0" prefWidth="600.0" style="-fx-background-color: #87CEEB;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dixiesystems.menu_unidad3.PrincipalController">
+    <children>
+        <Label layoutX="185.0" layoutY="14.0" style="-fx-padding: 10px; -fx-font-weight: bold; -fx-border-color: #FF00FF;" text="Menú Unidad 3">
+            <font>
+                <Font size="33.0" />
+            </font>
+            <textFill>
+                <LinearGradient endX="0.9772727850711707" endY="0.85984847852678" startX="0.9810606367660292" startY="0.45075745293588343">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color red="0.8199999928474426" blue="0.4251232445240021" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="0.2321999967098236" green="0.5636273622512817" blue="0.8600000143051147" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </textFill>
+        </Label>
+
+        <!-- VBox para organizar los botones -->
+        <Button layoutX="37.0" layoutY="159.0" mnemonicParsing="false" onAction="#onTiposOptimizacion" prefHeight="37.0" prefWidth="254.0" text="Tipos de optimización" textFill="#300fa6">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Button>
+      <Button layoutX="306.0" layoutY="159.0" mnemonicParsing="false" onAction="#onMirilla" prefHeight="37.0" prefWidth="254.0" text="Mirilla" textFill="#0f19a6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="37.0" layoutY="211.0" mnemonicParsing="false" onAction="#onLocales" prefHeight="37.0" prefWidth="254.0" text="Locales" textFill="#300fa6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="37.0" layoutY="257.0" mnemonicParsing="false" onAction="#onCiclos" prefHeight="37.0" prefWidth="254.0" text="Ciclos" textFill="#300fa6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="37.0" layoutY="306.0" mnemonicParsing="false" onAction="#onGlobales" prefHeight="37.0" prefWidth="254.0" text="Globales" textFill="#300fa6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="306.0" layoutY="257.0" mnemonicParsing="false" onAction="#onCostoEjecucion" prefHeight="37.0" prefWidth="254.0" text="Costo de ejecución " textFill="#300fa6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="306.0" layoutY="211.0" mnemonicParsing="false" onAction="#onAreaRectangulo" prefHeight="37.0" prefWidth="254.0" text="Criterios para mejorar código" textFill="#300fa6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="306.0" layoutY="306.0" mnemonicParsing="false" onAction="#onFlujoDeDatos" prefHeight="37.0" prefWidth="254.0" text="Herramientas para análisi de FD" textFill="#300fa6">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>
